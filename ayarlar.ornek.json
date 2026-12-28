@@ -1,0 +1,13 @@
+{
+  "baslik": "Ulaşım Aylık Yol Masrafı",
+  "masraf_grubu": "Ulaşım",
+  "masraf_tipi": "Aylık Yol Masrafı",
+  "proje": "PROJE ADI",
+  "para_birimi": "TL",
+  "aciklama_sablonu": "Ofis {gun} günlük yol ücreti.",
+  "gunluk_ucret": {
+    "2026": 200
+  },
+  "soru_saati_en_erken": 14,
+  "geriye_donuk_gun": 7
+}
